@@ -16,11 +16,6 @@ Buss é um aplicativo Flutter para gerenciar rotas de ônibus de forma simples e
 
 ---
 
-## Screenshots
-
-*(Aqui você pode adicionar imagens do app, se desejar)*
-
----
 
 ## Tecnologias utilizadas
 
@@ -29,10 +24,3 @@ Buss é um aplicativo Flutter para gerenciar rotas de ônibus de forma simples e
 
 ---
 
-## Como rodar o app
-
-1. Clone o repositório:
-
-```bash
-git clone https://github.com/seu-usuario/buss.git
-cd buss
