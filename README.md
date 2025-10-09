@@ -23,34 +23,23 @@ Buss é um aplicativo Flutter para gerenciar rotas de ônibus de forma simples e
 - [Dart](https://dart.dev/)
 
 ---
-Estrutura do App
+## Estrutura do App
 
-main.dart: arquivo principal que inicializa o app e configura os temas.
+- main.dart: arquivo principal que inicializa o app e configura os temas.
 
-OnboardingFlow: fluxo de introdução do app.
+- OnboardingFlow: fluxo de introdução do app.
 
-RouteListPage: página principal que exibe e gerencia rotas.
+- RouteListPage: página principal que exibe e gerencia rotas.
 
-AddRoutePage: formulário para adicionar ou editar rotas.
+- AddRoutePage: formulário para adicionar ou editar rotas.
 
-Model BusRoute: representa uma rota de ônibus com origem, destino, horário e paradas.
+- Model BusRoute: representa uma rota de ônibus com origem, destino, horário e paradas.
 
-Contribuindo
 
-Contribuições são bem-vindas! Para contribuir:
 
-Fork o repositório.
-
-Crie uma branch para sua feature (git checkout -b feature/nova-funcionalidade).
-
-Commit suas alterações (git commit -m 'Adiciona nova funcionalidade').
-
-Push para a branch (git push origin feature/nova-funcionalidade).
-
-Abra um Pull Request.
-
-Licença
+### Licença
 
 Este projeto está licenciado sob a MIT License
 .
+
 
